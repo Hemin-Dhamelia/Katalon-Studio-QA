@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [SeleniumSuite]">
+  <test thread-count="5" name="Scenario3TestRun(failed)">
+    <classes>
+      <class name="scenario.Scenario5Test">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="changeAcademicCalendar"/>
+        </methods>
+      </class> <!-- scenario.Scenario5Test -->
+    </classes>
+  </test> <!-- Scenario3TestRun(failed) -->
+</suite> <!-- Failed suite [SeleniumSuite] -->

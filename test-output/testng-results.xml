@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-04-03T19:54:17 EDT" name="SeleniumSuite" finished-at="2025-04-03T20:04:20 EDT" duration-ms="603035">
+    <groups>
+    </groups>
+    <test started-at="2025-04-03T19:54:17 EDT" name="Scenario3TestRun" finished-at="2025-04-03T20:04:20 EDT" duration-ms="603035">
+      <class name="scenario.Scenario5Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:scenario.Scenario5Test@1a451d4d]" started-at="2025-04-03T20:01:58 EDT" name="setup" finished-at="2025-04-03T20:02:03 EDT" duration-ms="5317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="changeAcademicCalendar()[pri:0, instance:scenario.Scenario5Test@1a451d4d]" started-at="2025-04-03T20:02:03 EDT" name="changeAcademicCalendar" finished-at="2025-04-03T20:04:20 EDT" duration-ms="136610" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- changeAcademicCalendar -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:scenario.Scenario5Test@1a451d4d]" started-at="2025-04-03T20:04:20 EDT" name="tearDown" finished-at="2025-04-03T20:04:20 EDT" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- scenario.Scenario5Test -->
+      <class name="scenario.Scenario4Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:scenario.Scenario4Test@62150f9e]" started-at="2025-04-03T20:01:08 EDT" name="setup" finished-at="2025-04-03T20:01:14 EDT" duration-ms="5565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="downloadDatasetFromOneSearch()[pri:0, instance:scenario.Scenario4Test@62150f9e]" started-at="2025-04-03T20:01:14 EDT" name="downloadDatasetFromOneSearch" finished-at="2025-04-03T20:01:58 EDT" duration-ms="43964" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- downloadDatasetFromOneSearch -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:scenario.Scenario4Test@62150f9e]" started-at="2025-04-03T20:01:58 EDT" name="tearDown" finished-at="2025-04-03T20:01:58 EDT" duration-ms="114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- scenario.Scenario4Test -->
+      <class name="scenario.Scenario1Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:scenario.Scenario1Test@f5ac9e4]" started-at="2025-04-03T19:54:17 EDT" name="setup" finished-at="2025-04-03T19:54:25 EDT" duration-ms="7771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="runTranscriptDownloadScenario()[pri:0, instance:scenario.Scenario1Test@f5ac9e4]" started-at="2025-04-03T19:54:25 EDT" name="runTranscriptDownloadScenario" finished-at="2025-04-03T19:56:00 EDT" duration-ms="94918" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runTranscriptDownloadScenario -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:scenario.Scenario1Test@f5ac9e4]" started-at="2025-04-03T19:56:00 EDT" name="tearDown" finished-at="2025-04-03T19:56:00 EDT" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- scenario.Scenario1Test -->
+      <class name="scenario.Scenario3Test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:scenario.Scenario3Test@6c80d78a]" started-at="2025-04-03T19:59:45 EDT" name="setup" finished-at="2025-04-03T19:59:51 EDT" duration-ms="5640" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="reserveSnellRoom()[pri:0, instance:scenario.Scenario3Test@6c80d78a]" started-at="2025-04-03T19:59:51 EDT" name="reserveSnellRoom" finished-at="2025-04-03T20:01:08 EDT" duration-ms="77230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reserveSnellRoom -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:scenario.Scenario3Test@6c80d78a]" started-at="2025-04-03T20:01:08 EDT" name="teardown" finished-at="2025-04-03T20:01:08 EDT" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- scenario.Scenario3Test -->
+      <class name="scenario.Scenario2Test">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:scenario.Scenario2Test@52e6fdee]" started-at="2025-04-03T19:56:00 EDT" name="setUp" finished-at="2025-04-03T19:56:06 EDT" duration-ms="5806" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginToCanvas()[pri:1, instance:scenario.Scenario2Test@52e6fdee]" started-at="2025-04-03T19:56:06 EDT" name="loginToCanvas" finished-at="2025-04-03T19:57:40 EDT" duration-ms="94250" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginToCanvas -->
+        <test-method signature="openCalendarAndAddToDos()[pri:2, instance:scenario.Scenario2Test@52e6fdee]" started-at="2025-04-03T19:57:40 EDT" name="openCalendarAndAddToDos" finished-at="2025-04-03T19:59:45 EDT" depends-on-methods="scenario.Scenario2Test.loginToCanvas" duration-ms="125137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openCalendarAndAddToDos -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:scenario.Scenario2Test@52e6fdee]" started-at="2025-04-03T19:59:45 EDT" name="tearDown" finished-at="2025-04-03T19:59:45 EDT" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- scenario.Scenario2Test -->
+    </test> <!-- Scenario3TestRun -->
+  </suite> <!-- SeleniumSuite -->
+</testng-results>
